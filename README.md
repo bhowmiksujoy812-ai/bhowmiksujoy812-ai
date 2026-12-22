@@ -1,7 +1,7 @@
-[![Sujoy Bhowmik · AI/ML and computer vision · Open my retro desktop portfolio](assets/sujoy-orbit.gif)](https://sujoy-bhowmik.pages.dev/)
+[![Sujoy Bhowmik · AI/ML and computer vision · Open my retro desktop portfolio](assets/sujoy-hologram.gif)](https://sujoy-bhowmik.pages.dev/)
 
 <p align="center">
-<a href="https://sujoy-bhowmik.pages.dev/"><img src="assets/nav-home.svg" width="19%" alt="Sujoy OS"></a><a href="https://sujoy-bhowmik.pages.dev/about/"><img src="assets/nav-about.svg" width="19%" alt="About"></a><a href="https://sujoy-bhowmik.pages.dev/projects/"><img src="assets/nav-projects.svg" width="19%" alt="Projects"></a><a href="https://sujoy-bhowmik.pages.dev/journey/"><img src="assets/nav-journey.svg" width="19%" alt="Skills"></a><a href="https://sujoy-bhowmik.pages.dev/contact/"><img src="assets/nav-contact.svg" width="19%" alt="Contact"></a>
+<a href="https://sujoy-bhowmik.pages.dev/"><img src="assets/nav-home.svg" width="19%" alt="Sujoy OS"></a>
 </p>
 
 # Hi, I'm Sujoy 👋
