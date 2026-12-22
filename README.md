@@ -1,4 +1,4 @@
-[![Sujoy Bhowmik · AI/ML and computer vision · Open my retro desktop portfolio](assets/sujoy-os.webp)](https://sujoy-bhowmik.pages.dev/)
+[![Sujoy Bhowmik · AI/ML and computer vision · Open my retro desktop portfolio](assets/sujoy-hologram.gif)](https://sujoy-bhowmik.pages.dev/)
 
 <p align="center">
   <a href="https://sujoy-bhowmik.pages.dev/"><img src="assets/home.svg" width="26" height="26" align="middle" alt="">&nbsp;<strong>Sujoy&nbsp;OS</strong></a> &nbsp;
