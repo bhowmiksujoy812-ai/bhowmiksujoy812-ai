@@ -4,7 +4,7 @@
 <a href="https://sujoy-bhowmik.pages.dev/"><img src="assets/nav-home.svg" width="19%" alt="Sujoy OS"></a>
 </p>
 
-# Hi, I'm Sujoy 👋
+# Hi, I'm Sujoy 
 
 I'm a **B.Tech CSE (AI & ML)** student at **Sister Nivedita University** in Kolkata, India. I use Python to explore how computers interpret images. I also build Chrome extensions and Android apps.
 
